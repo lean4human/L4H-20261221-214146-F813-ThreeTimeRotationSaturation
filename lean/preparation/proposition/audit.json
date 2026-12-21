@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At zero angle the deviation vanishes while the model still attains one half.",
+      "clause": "threeTimeRotationSaturation",
+      "conclusion": "The three equalities, deviation, individual probabilities and sharp maximum are all tested.",
+      "definitions": "The readout uses the transpose rotation, giving the negative sine in its first coordinate.",
+      "dependencies": "The transverse product gives negative sine squared. Maximizing the two transitions uses the absolute cosine.",
+      "hypotheses": "Initial vector zero, zero bias and unit visibility implement the stated special experiment.",
+      "nonvacuity": "The sine and cosine identity ensures orthogonality and determinant one at each angle.",
+      "quantifiers": "The angle ranges over all reals and every triple of signs is included.",
+      "scope_and_credit": "Appendix A subsection five specifies the equal rotations. Changing transverse axes merely relabels coordinates.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "623cea9e2f7cd62221b13924a6e8bbe37d600f1bc926915851509747d4bc4d94",
+  "repository": "lean4human/L4H-20261221-214146-F813-ThreeTimeRotationSaturation",
+  "reviewer_operation": "site-review-cEpyFLolLw34Niq3Xz5twbbzQnN6nOGzDEphyFy_J8o",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The readout uses the transpose rotation, giving the negative sine in its first coordinate. Initial vector zero, zero bias and unit visibility implement the stated special experiment. The three equalities, deviation, individual probabilities and sharp maximum are all tested. The transverse product gives negative sine squared. Maximizing the two transitions uses the absolute cosine.",
+  "source_digest": "7affc9a52b863c719d51191fd981976b950fe6d1f943b3707be2e7e44f9675e0",
+  "target_id": "proposition"
+}
