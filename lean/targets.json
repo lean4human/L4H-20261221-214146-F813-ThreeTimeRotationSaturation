@@ -9,5 +9,35 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261221-214146-F813-ThreeTimeRotationSaturation",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "420e0fbc6d6186a1ef59ec08121aed997c7da5dd41d9ba3933bc7555ecf29ea0",
+      "source": {
+        "revision": "4e99c08264b896922aecf8029e972a9b84470286",
+        "path": "README.md",
+        "sha256": "7affc9a52b863c719d51191fd981976b950fe6d1f943b3707be2e7e44f9675e0",
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Page 12, Appendix A, subsection 5, Saturation by the model",
+        "prior_credit": "Carli, Melegari and Solinas establish this result in the fixed paper. The finite Lean development independently verifies it from the stated Bloch model. The original paper credits Nath, Saha, Home and Sinha for the two-time optimization and strategy."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real angle $\\theta$, the maximally mixed initial qubit with equal y-axis rotations and final projective measurement satisfies A, B and D. Its violation is $\\sin^2\\theta/4$, its eight probabilities are $(1+S_1S_2\\cos\\theta)(1+S_2S_3\\cos\\theta)/8$, and its maximum is $(1+|\\cos\\theta|)^2/8$, equal to the stated sharp probability bound.",
+          "title": "Exact saturation by equal rotations of a maximally mixed qubit",
+          "value": "Appendix A subsection five provides the physical attainment calculation for all angles. The exact target checks the rotation matrix, its orientation, and all outcomes on this one-parameter model, including negative cosine and zero violation."
+        },
+        "zh": {
+          "statement": "对任意实角 $\\theta$，最大混合初态、相同 y 轴旋转及末次投影测量满足 A、B、D。违背为 $\\sin^2\\theta/4$，八个概率为 $(1+S_1S_2\\cos\\theta)(1+S_2S_3\\cos\\theta)/8$，最大概率为 $(1+|\\cos\\theta|)^2/8$ 并等于所给尖锐概率界。",
+          "title": "最大混合量子比特等角旋转模型的精确取等",
+          "value": "将原文给出的数学结论及其有限维模型写成精确可核验的命题。"
+        }
+      }
+    }
+  }
 }
